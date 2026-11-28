@@ -5,37 +5,37 @@ Automated daily sync of up to **10,000 recent malicious IPs** from AbuseIPDB, or
 ## 📊 Current Statistics
 
 - **Total Malicious IPs**: 10,000
-- **Countries Represented**: 139
-- **Last Updated**: 2026-11-27T22:15:54.497Z
+- **Countries Represented**: 136
+- **Last Updated**: 2026-11-28T22:03:07.528Z
 - **Next Update**: Automatically runs daily at midnight UTC
 
 ## 🌍 Top Countries by IP Count
 
 | Rank | Country | Code | IP Count | List |
 |------|---------|------|----------|------|
-| 1 | United States | US | 2,967 | [View](./countries/us/list.txt) |
-| 2 | China | CN | 903 | [View](./countries/cn/list.txt) |
-| 3 | Netherlands | NL | 864 | [View](./countries/nl/list.txt) |
-| 4 | Germany | DE | 567 | [View](./countries/de/list.txt) |
-| 5 | South Korea | KR | 379 | [View](./countries/kr/list.txt) |
-| 6 | SG | SG | 313 | [View](./countries/sg/list.txt) |
-| 7 | United Kingdom | GB | 287 | [View](./countries/gb/list.txt) |
-| 8 | India | IN | 272 | [View](./countries/in/list.txt) |
-| 9 | France | FR | 258 | [View](./countries/fr/list.txt) |
-| 10 | Brazil | BR | 248 | [View](./countries/br/list.txt) |
-| 11 | Russia | RU | 220 | [View](./countries/ru/list.txt) |
-| 12 | HK | HK | 200 | [View](./countries/hk/list.txt) |
-| 13 | Japan | JP | 150 | [View](./countries/jp/list.txt) |
-| 14 | MY | MY | 145 | [View](./countries/my/list.txt) |
-| 15 | Vietnam | VN | 141 | [View](./countries/vn/list.txt) |
-| 16 | Canada | CA | 134 | [View](./countries/ca/list.txt) |
-| 17 | Indonesia | ID | 129 | [View](./countries/id/list.txt) |
-| 18 | TW | TW | 91 | [View](./countries/tw/list.txt) |
-| 19 | Ukraine | UA | 89 | [View](./countries/ua/list.txt) |
-| 20 | SE | SE | 89 | [View](./countries/se/list.txt) |
+| 1 | United States | US | 2,875 | [View](./countries/us/list.txt) |
+| 2 | China | CN | 1,024 | [View](./countries/cn/list.txt) |
+| 3 | Netherlands | NL | 952 | [View](./countries/nl/list.txt) |
+| 4 | Germany | DE | 464 | [View](./countries/de/list.txt) |
+| 5 | United Kingdom | GB | 352 | [View](./countries/gb/list.txt) |
+| 6 | SG | SG | 333 | [View](./countries/sg/list.txt) |
+| 7 | South Korea | KR | 320 | [View](./countries/kr/list.txt) |
+| 8 | India | IN | 297 | [View](./countries/in/list.txt) |
+| 9 | Brazil | BR | 274 | [View](./countries/br/list.txt) |
+| 10 | France | FR | 231 | [View](./countries/fr/list.txt) |
+| 11 | Russia | RU | 217 | [View](./countries/ru/list.txt) |
+| 12 | Japan | JP | 201 | [View](./countries/jp/list.txt) |
+| 13 | HK | HK | 167 | [View](./countries/hk/list.txt) |
+| 14 | MY | MY | 153 | [View](./countries/my/list.txt) |
+| 15 | Canada | CA | 150 | [View](./countries/ca/list.txt) |
+| 16 | Indonesia | ID | 140 | [View](./countries/id/list.txt) |
+| 17 | Vietnam | VN | 139 | [View](./countries/vn/list.txt) |
+| 18 | TW | TW | 85 | [View](./countries/tw/list.txt) |
+| 19 | Ukraine | UA | 84 | [View](./countries/ua/list.txt) |
+| 20 | SE | SE | 69 | [View](./countries/se/list.txt) |
 
 
-*...and 119 more countries*
+*...and 116 more countries*
 
 
 ## 📁 Repository Structure
@@ -45,7 +45,7 @@ Automated daily sync of up to **10,000 recent malicious IPs** from AbuseIPDB, or
 ├── README.md              # This file - Overview and stats
 ├── STATISTICS.md          # Detailed statistics and analysis
 ├── list.txt               # Complete global list (10,000 IPs)
-└── countries/             # Country-specific folders (139 countries)
+└── countries/             # Country-specific folders (136 countries)
     ├── us/list.txt        # United States IPs
     ├── cn/list.txt        # China IPs
     ├── ru/list.txt        # Russia IPs
@@ -124,7 +124,7 @@ done < list.txt
 - **Invalid IPs Filtered**: 0
 - **Fallback Lookups**: 0
 - **Unknown Countries**: 0
-- **Unique Countries**: 139
+- **Unique Countries**: 136
 
 ## ⚠️ Important Notes
 - **False Positives**: Review lists before deploying to production
@@ -150,8 +150,8 @@ For more detailed statistics and analysis, see [STATISTICS.md](./STATISTICS.md).
 
 ---
 
-**Automated System** | ** Daily Updates** | ** 10,000 IPs** | ** 139 Countries**
+**Automated System** | ** Daily Updates** | ** 10,000 IPs** | ** 136 Countries**
 
-*Last Updated: 2026-11-27T22:15:54.497Z*  
+*Last Updated: 2026-11-28T22:03:07.528Z*  
 *Next Update: Daily at 00:00 UTC*  
 *Data Source: AbuseIPDB (Confidence 75%+)*
