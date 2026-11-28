@@ -1,1 +1,2 @@
-158.140.69.234 | Country: PS | Confidence: 100% | Reason: Malicious Activity
+195.123.166.41 | Country: PS | Confidence: 100% | Reason: Malicious Activity
+213.6.89.24 | Country: PS | Confidence: 100% | Reason: Malicious Activity
