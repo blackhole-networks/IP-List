@@ -1,4 +1,3 @@
-45.161.237.220 | Country: PY | Confidence: 100% | Reason: Malicious Activity
-190.128.241.2 | Country: PY | Confidence: 100% | Reason: Malicious Activity
-186.158.200.238 | Country: PY | Confidence: 100% | Reason: Malicious Activity
 186.16.151.140 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+45.238.39.18 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+37.230.57.240 | Country: PY | Confidence: 100% | Reason: Malicious Activity
