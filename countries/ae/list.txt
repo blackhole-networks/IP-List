@@ -1,7 +1,10 @@
-86.98.158.219 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+94.206.93.90 | Country: AE | Confidence: 100% | Reason: Malicious Activity
 74.162.106.25 | Country: AE | Confidence: 100% | Reason: Malicious Activity
-20.46.45.121 | Country: AE | Confidence: 100% | Reason: Malicious Activity
-80.227.98.94 | Country: AE | Confidence: 100% | Reason: Malicious Activity
-94.205.250.78 | Country: AE | Confidence: 100% | Reason: Malicious Activity
-5.195.131.210 | Country: AE | Confidence: 100% | Reason: Malicious Activity
 139.185.55.154 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+5.32.61.6 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+2.50.56.251 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+20.46.45.121 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+5.31.23.227 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+86.98.158.219 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+165.154.12.82 | Country: AE | Confidence: 100% | Reason: Malicious Activity
+165.154.12.139 | Country: AE | Confidence: 100% | Reason: Malicious Activity
