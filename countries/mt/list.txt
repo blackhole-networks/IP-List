@@ -1,2 +1,1 @@
-85.119.122.2 | Country: MT | Confidence: 100% | Reason: Malicious Activity
-88.203.31.91 | Country: MT | Confidence: 100% | Reason: Malicious Activity
+77.25.133.45 | Country: MT | Confidence: 100% | Reason: Malicious Activity
