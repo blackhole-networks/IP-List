@@ -1,4 +1,5 @@
-197.140.40.47 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
-41.111.227.10 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
 196.20.73.90 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
-154.242.227.200 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
+105.96.0.156 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
+41.111.227.10 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
+154.242.231.4 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
+41.111.172.25 | Country: DZ | Confidence: 100% | Reason: Malicious Activity
