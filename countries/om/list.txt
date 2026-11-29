@@ -1,2 +1,2 @@
-5.36.220.54 | Country: OM | Confidence: 100% | Reason: Malicious Activity
-154.41.126.47 | Country: OM | Confidence: 100% | Reason: Malicious Activity
+37.28.4.187 | Country: OM | Confidence: 100% | Reason: Malicious Activity
+37.28.28.87 | Country: OM | Confidence: 100% | Reason: Malicious Activity
