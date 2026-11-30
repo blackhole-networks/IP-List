@@ -1,4 +1,2 @@
-190.56.18.86 | Country: GT | Confidence: 100% | Reason: Malicious Activity
 190.149.6.54 | Country: GT | Confidence: 100% | Reason: Malicious Activity
-190.61.58.89 | Country: GT | Confidence: 100% | Reason: Malicious Activity
-190.115.5.17 | Country: GT | Confidence: 100% | Reason: Malicious Activity
+181.189.27.71 | Country: GT | Confidence: 100% | Reason: Malicious Activity
