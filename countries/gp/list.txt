@@ -1,2 +1,1 @@
-90.15.178.190 | Country: GP | Confidence: 100% | Reason: Malicious Activity
-5.187.117.198 | Country: GP | Confidence: 100% | Reason: Malicious Activity
+5.187.97.40 | Country: GP | Confidence: 100% | Reason: Malicious Activity
