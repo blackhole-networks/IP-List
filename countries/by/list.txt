@@ -1,4 +1,1 @@
-91.149.132.69 | Country: BY | Confidence: 100% | Reason: Malicious Activity
 176.60.208.29 | Country: BY | Confidence: 100% | Reason: Malicious Activity
-86.57.226.122 | Country: BY | Confidence: 100% | Reason: Malicious Activity
-178.121.159.210 | Country: BY | Confidence: 100% | Reason: Malicious Activity
