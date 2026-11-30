@@ -1,1 +1,2 @@
+37.221.208.71 | Country: HU | Confidence: 100% | Reason: Malicious Activity
 195.228.174.61 | Country: HU | Confidence: 100% | Reason: Malicious Activity
