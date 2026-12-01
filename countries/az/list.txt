@@ -1,7 +1,5 @@
-216.147.123.2 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
-94.20.62.126 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
 185.143.197.45 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
-37.114.146.153 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
-37.26.61.122 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
+216.147.123.94 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
 94.20.62.78 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
+94.20.62.126 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
 81.17.95.30 | Country: AZ | Confidence: 100% | Reason: Malicious Activity
