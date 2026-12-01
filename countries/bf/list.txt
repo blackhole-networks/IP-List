@@ -1,2 +1,2 @@
-38.170.131.82 | Country: BF | Confidence: 100% | Reason: Malicious Activity
-102.179.207.235 | Country: BF | Confidence: 100% | Reason: Malicious Activity
+102.179.135.86 | Country: BF | Confidence: 100% | Reason: Malicious Activity
+38.170.51.198 | Country: BF | Confidence: 100% | Reason: Malicious Activity
