@@ -1,8 +1,5 @@
-93.177.157.179 | Country: GE | Confidence: 100% | Reason: Malicious Activity
 193.24.126.145 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+85.117.56.104 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+37.131.224.130 | Country: GE | Confidence: 100% | Reason: Malicious Activity
 91.231.218.149 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-193.24.126.139 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-185.99.6.59 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-37.230.247.206 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-92.51.101.162 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-176.74.65.26 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+95.104.122.17 | Country: GE | Confidence: 100% | Reason: Malicious Activity
