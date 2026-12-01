@@ -6,29 +6,29 @@
 - **Countries Represented**: 133
 - **Fallback Lookups Performed**: 0
 - **Unknown Country IPs**: 0
-- **Last Updated**: 2026-11-30T22:16:42.311Z
+- **Last Updated**: 2026-12-01T22:03:24.583Z
 
 ## Top Countries by IP Count
-1. **United States** (US): 3065 IPs
-2. **Netherlands** (NL): 967 IPs
-3. **China** (CN): 919 IPs
-4. **Germany** (DE): 410 IPs
-5. **South Korea** (KR): 334 IPs
-6. **India** (IN): 295 IPs
-7. **SG** (SG): 294 IPs
-8. **United Kingdom** (GB): 273 IPs
-9. **Brazil** (BR): 249 IPs
-10. **HK** (HK): 241 IPs
-11. **France** (FR): 214 IPs
-12. **Russia** (RU): 202 IPs
-13. **Japan** (JP): 160 IPs
-14. **Vietnam** (VN): 143 IPs
-15. **Canada** (CA): 137 IPs
-16. **MY** (MY): 128 IPs
-17. **Indonesia** (ID): 127 IPs
-18. **BE** (BE): 96 IPs
-19. **TW** (TW): 87 IPs
-20. **SE** (SE): 86 IPs
+1. **United States** (US): 2969 IPs
+2. **China** (CN): 971 IPs
+3. **Netherlands** (NL): 941 IPs
+4. **Germany** (DE): 407 IPs
+5. **SG** (SG): 351 IPs
+6. **South Korea** (KR): 317 IPs
+7. **India** (IN): 276 IPs
+8. **United Kingdom** (GB): 276 IPs
+9. **BE** (BE): 258 IPs
+10. **Brazil** (BR): 248 IPs
+11. **Russia** (RU): 244 IPs
+12. **France** (FR): 233 IPs
+13. **HK** (HK): 217 IPs
+14. **Japan** (JP): 178 IPs
+15. **Indonesia** (ID): 140 IPs
+16. **Vietnam** (VN): 136 IPs
+17. **MY** (MY): 134 IPs
+18. **Canada** (CA): 118 IPs
+19. **Ukraine** (UA): 83 IPs
+20. **SE** (SE): 75 IPs
 
 ## Data Source
 - **Provider**: AbuseIPDB
