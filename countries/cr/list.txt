@@ -1,3 +1,2 @@
-190.10.8.95 | Country: CR | Confidence: 100% | Reason: Malicious Activity
-200.229.145.83 | Country: CR | Confidence: 100% | Reason: Malicious Activity
-186.179.74.118 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+181.78.182.132 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+190.171.108.25 | Country: CR | Confidence: 100% | Reason: Malicious Activity
