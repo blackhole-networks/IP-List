@@ -1,8 +1,4 @@
-45.172.152.74 | Country: DO | Confidence: 100% | Reason: Malicious Activity
-148.101.83.109 | Country: DO | Confidence: 100% | Reason: Malicious Activity
-179.61.30.12 | Country: DO | Confidence: 100% | Reason: Malicious Activity
-190.167.4.116 | Country: DO | Confidence: 100% | Reason: Malicious Activity
-181.37.71.70 | Country: DO | Confidence: 100% | Reason: Malicious Activity
 148.103.9.8 | Country: DO | Confidence: 100% | Reason: Malicious Activity
+45.172.152.74 | Country: DO | Confidence: 100% | Reason: Malicious Activity
 148.103.14.230 | Country: DO | Confidence: 100% | Reason: Malicious Activity
-148.103.25.102 | Country: DO | Confidence: 100% | Reason: Malicious Activity
+190.167.4.116 | Country: DO | Confidence: 100% | Reason: Malicious Activity
