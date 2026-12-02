@@ -1,10 +1,7 @@
-41.230.60.199 | Country: TN | Confidence: 100% | Reason: Malicious Activity
+41.224.62.206 | Country: TN | Confidence: 100% | Reason: Malicious Activity
 196.203.63.80 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-197.17.32.124 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-197.5.145.150 | Country: TN | Confidence: 100% | Reason: Malicious Activity
 196.203.231.220 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-197.5.145.114 | Country: TN | Confidence: 100% | Reason: Malicious Activity
 193.95.2.23 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-41.226.253.247 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-196.239.130.108 | Country: TN | Confidence: 100% | Reason: Malicious Activity
-193.95.2.104 | Country: TN | Confidence: 100% | Reason: Malicious Activity
+197.5.145.150 | Country: TN | Confidence: 100% | Reason: Malicious Activity
+196.238.37.21 | Country: TN | Confidence: 100% | Reason: Malicious Activity
+197.5.145.114 | Country: TN | Confidence: 100% | Reason: Malicious Activity
