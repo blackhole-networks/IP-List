@@ -1,3 +1,5 @@
-160.154.84.189 | Country: CI | Confidence: 100% | Reason: Malicious Activity
-160.154.76.46 | Country: CI | Confidence: 100% | Reason: Malicious Activity
-41.66.49.76 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.155.16.199 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.120.50.157 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.120.154.180 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.154.84.192 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+102.67.223.3 | Country: CI | Confidence: 100% | Reason: Malicious Activity
