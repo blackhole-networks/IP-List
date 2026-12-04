@@ -3,32 +3,32 @@
 ## Overview
 - **Total Malicious IPs**: 10000
 - **Invalid IPs Filtered**: 0
-- **Countries Represented**: 140
+- **Countries Represented**: 142
 - **Fallback Lookups Performed**: 0
 - **Unknown Country IPs**: 0
-- **Last Updated**: 2026-12-03T22:17:19.616Z
+- **Last Updated**: 2026-12-04T22:03:31.846Z
 
 ## Top Countries by IP Count
-1. **United States** (US): 3001 IPs
-2. **Netherlands** (NL): 1073 IPs
-3. **China** (CN): 1000 IPs
-4. **Germany** (DE): 435 IPs
-5. **United Kingdom** (GB): 310 IPs
-6. **SG** (SG): 308 IPs
-7. **South Korea** (KR): 305 IPs
-8. **India** (IN): 248 IPs
-9. **Brazil** (BR): 246 IPs
-10. **HK** (HK): 212 IPs
-11. **France** (FR): 211 IPs
-12. **Japan** (JP): 206 IPs
-13. **Russia** (RU): 188 IPs
-14. **MY** (MY): 172 IPs
-15. **Canada** (CA): 153 IPs
-16. **Indonesia** (ID): 116 IPs
-17. **Vietnam** (VN): 112 IPs
-18. **TW** (TW): 90 IPs
-19. **Ukraine** (UA): 88 IPs
-20. **SE** (SE): 82 IPs
+1. **United States** (US): 3118 IPs
+2. **Netherlands** (NL): 1054 IPs
+3. **China** (CN): 908 IPs
+4. **Germany** (DE): 362 IPs
+5. **South Korea** (KR): 295 IPs
+6. **SG** (SG): 287 IPs
+7. **United Kingdom** (GB): 287 IPs
+8. **Brazil** (BR): 261 IPs
+9. **India** (IN): 245 IPs
+10. **Russia** (RU): 227 IPs
+11. **HK** (HK): 220 IPs
+12. **France** (FR): 208 IPs
+13. **Japan** (JP): 158 IPs
+14. **Canada** (CA): 145 IPs
+15. **Indonesia** (ID): 124 IPs
+16. **MY** (MY): 123 IPs
+17. **Vietnam** (VN): 119 IPs
+18. **Argentina** (AR): 101 IPs
+19. **Ukraine** (UA): 98 IPs
+20. **TW** (TW): 88 IPs
 
 ## Data Source
 - **Provider**: AbuseIPDB
