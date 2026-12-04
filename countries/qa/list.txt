@@ -1,12 +1,2 @@
-34.18.1.222 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.218.192 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.212.57 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-82.148.115.75 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.120.127 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.13.166 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.112.85 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.179.228 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.71.131 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.228.82 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.162.52 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.126.32 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.230.76 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.238.90 | Country: QA | Confidence: 100% | Reason: Malicious Activity
