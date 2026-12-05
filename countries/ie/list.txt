@@ -1,8 +1,6 @@
-34.243.241.170 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-4.210.91.174 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-51.199.79.154 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-84.203.123.110 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-109.79.22.251 | Country: IE | Confidence: 100% | Reason: Malicious Activity
 80.233.12.109 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-40.69.208.247 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+34.243.241.170 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+98.71.8.129 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+84.203.123.110 | Country: IE | Confidence: 100% | Reason: Malicious Activity
 20.67.161.194 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+185.55.206.223 | Country: IE | Confidence: 100% | Reason: Malicious Activity
