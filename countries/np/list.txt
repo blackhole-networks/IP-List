@@ -1,6 +1,5 @@
-202.70.78.237 | Country: NP | Confidence: 100% | Reason: Malicious Activity
-103.189.161.70 | Country: NP | Confidence: 100% | Reason: Malicious Activity
 103.89.157.25 | Country: NP | Confidence: 100% | Reason: Malicious Activity
-103.124.96.179 | Country: NP | Confidence: 100% | Reason: Malicious Activity
-103.189.161.92 | Country: NP | Confidence: 100% | Reason: Malicious Activity
-43.245.86.57 | Country: NP | Confidence: 100% | Reason: Malicious Activity
+157.119.70.200 | Country: NP | Confidence: 100% | Reason: Malicious Activity
+103.144.106.72 | Country: NP | Confidence: 100% | Reason: Malicious Activity
+103.235.198.33 | Country: NP | Confidence: 100% | Reason: Malicious Activity
+103.124.99.237 | Country: NP | Confidence: 100% | Reason: Malicious Activity
