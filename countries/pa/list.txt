@@ -1,5 +1,1 @@
-186.74.196.106 | Country: PA | Confidence: 100% | Reason: Malicious Activity
 200.46.212.206 | Country: PA | Confidence: 100% | Reason: Malicious Activity
-45.237.184.121 | Country: PA | Confidence: 100% | Reason: Malicious Activity
-190.219.79.112 | Country: PA | Confidence: 100% | Reason: Malicious Activity
-200.46.56.62 | Country: PA | Confidence: 100% | Reason: Malicious Activity
