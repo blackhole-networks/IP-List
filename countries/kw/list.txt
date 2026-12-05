@@ -1,2 +1,1 @@
 62.150.237.107 | Country: KW | Confidence: 100% | Reason: Malicious Activity
-37.37.91.23 | Country: KW | Confidence: 100% | Reason: Malicious Activity
