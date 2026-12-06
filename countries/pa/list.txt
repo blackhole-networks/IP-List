@@ -1,1 +1,3 @@
 200.46.212.206 | Country: PA | Confidence: 100% | Reason: Malicious Activity
+186.74.196.106 | Country: PA | Confidence: 100% | Reason: Malicious Activity
+201.226.239.98 | Country: PA | Confidence: 100% | Reason: Malicious Activity
