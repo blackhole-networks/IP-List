@@ -1,2 +1,1 @@
-202.78.161.128 | Country: LU | Confidence: 100% | Reason: Malicious Activity
-45.132.195.155 | Country: LU | Confidence: 100% | Reason: Malicious Activity
+91.196.70.222 | Country: LU | Confidence: 100% | Reason: Malicious Activity
