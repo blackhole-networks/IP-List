@@ -1,2 +1,5 @@
+87.110.94.9 | Country: LV | Confidence: 100% | Reason: Malicious Activity
 80.233.146.182 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-188.92.77.12 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+84.15.219.141 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+46.109.139.229 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+185.176.220.121 | Country: LV | Confidence: 100% | Reason: Malicious Activity
