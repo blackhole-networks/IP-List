@@ -1,6 +1,5 @@
-77.89.245.118 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-83.218.211.42 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-188.130.180.2 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-178.17.171.102 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-217.12.113.50 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-185.164.83.242 | Country: MD | Confidence: 100% | Reason: Malicious Activity
+109.185.130.77 | Country: MD | Confidence: 100% | Reason: Malicious Activity
+195.22.240.220 | Country: MD | Confidence: 100% | Reason: Malicious Activity
+95.153.123.92 | Country: MD | Confidence: 100% | Reason: Malicious Activity
+46.55.17.69 | Country: MD | Confidence: 100% | Reason: Malicious Activity
+92.115.94.40 | Country: MD | Confidence: 100% | Reason: Malicious Activity
