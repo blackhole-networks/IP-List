@@ -1,2 +1,1 @@
-202.21.97.242 | Country: MN | Confidence: 100% | Reason: Malicious Activity
 192.82.92.148 | Country: MN | Confidence: 100% | Reason: Malicious Activity
