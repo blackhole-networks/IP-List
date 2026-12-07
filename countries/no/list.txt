@@ -1,9 +1,6 @@
 185.12.59.118 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+185.243.218.232 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+213.166.185.175 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+185.243.218.226 | Country: NO | Confidence: 100% | Reason: Malicious Activity
 45.133.195.246 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-185.181.61.203 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-213.128.171.156 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-79.160.149.15 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-185.243.218.231 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-193.200.229.243 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-158.173.166.7 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-88.88.155.138 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+89.151.200.0 | Country: NO | Confidence: 100% | Reason: Malicious Activity
