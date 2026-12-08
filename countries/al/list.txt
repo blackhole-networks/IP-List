@@ -1,3 +1,2 @@
-77.247.91.38 | Country: AL | Confidence: 100% | Reason: Malicious Activity
-193.163.187.107 | Country: AL | Confidence: 100% | Reason: Malicious Activity
-217.21.148.98 | Country: AL | Confidence: 100% | Reason: Malicious Activity
+79.98.115.14 | Country: AL | Confidence: 100% | Reason: Malicious Activity
+79.106.127.78 | Country: AL | Confidence: 100% | Reason: Malicious Activity
