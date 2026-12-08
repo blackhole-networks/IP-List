@@ -1,6 +1,3 @@
-36.37.200.111 | Country: KH | Confidence: 100% | Reason: Malicious Activity
 202.79.29.108 | Country: KH | Confidence: 100% | Reason: Malicious Activity
-103.115.173.112 | Country: KH | Confidence: 100% | Reason: Malicious Activity
-36.37.201.130 | Country: KH | Confidence: 100% | Reason: Malicious Activity
 103.242.56.171 | Country: KH | Confidence: 100% | Reason: Malicious Activity
-150.129.23.66 | Country: KH | Confidence: 100% | Reason: Malicious Activity
+103.239.52.43 | Country: KH | Confidence: 100% | Reason: Malicious Activity
