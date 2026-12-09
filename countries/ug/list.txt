@@ -1,4 +1,2 @@
-196.0.119.218 | Country: UG | Confidence: 100% | Reason: Malicious Activity
-196.0.124.150 | Country: UG | Confidence: 100% | Reason: Malicious Activity
-196.250.67.161 | Country: UG | Confidence: 100% | Reason: Malicious Activity
-196.0.107.2 | Country: UG | Confidence: 100% | Reason: Malicious Activity
+196.0.3.188 | Country: UG | Confidence: 100% | Reason: Malicious Activity
+196.0.24.238 | Country: UG | Confidence: 100% | Reason: Malicious Activity
