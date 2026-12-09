@@ -1,3 +1,4 @@
-85.90.162.70 | Country: HU | Confidence: 100% | Reason: Malicious Activity
-178.48.181.3 | Country: HU | Confidence: 100% | Reason: Malicious Activity
-45.9.168.192 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+146.70.120.30 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+45.9.168.93 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+37.120.144.165 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+37.221.208.71 | Country: HU | Confidence: 100% | Reason: Malicious Activity
