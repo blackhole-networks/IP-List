@@ -1,8 +1,8 @@
-200.107.163.195 | Country: PE | Confidence: 100% | Reason: Malicious Activity
-190.232.163.71 | Country: PE | Confidence: 100% | Reason: Malicious Activity
 179.6.164.130 | Country: PE | Confidence: 100% | Reason: Malicious Activity
-190.119.132.43 | Country: PE | Confidence: 100% | Reason: Malicious Activity
-170.246.58.85 | Country: PE | Confidence: 100% | Reason: Malicious Activity
-38.9.38.42 | Country: PE | Confidence: 100% | Reason: Malicious Activity
-45.231.81.150 | Country: PE | Confidence: 100% | Reason: Malicious Activity
 38.226.149.36 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+170.246.58.85 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+170.246.58.69 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+190.232.163.71 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+45.170.50.3 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+38.25.38.135 | Country: PE | Confidence: 100% | Reason: Malicious Activity
+200.62.234.117 | Country: PE | Confidence: 100% | Reason: Malicious Activity
