@@ -1,10 +1,7 @@
-149.54.40.182 | Country: AF | Confidence: 100% | Reason: Malicious Activity
+149.54.40.94 | Country: AF | Confidence: 100% | Reason: Malicious Activity
+149.54.40.222 | Country: AF | Confidence: 100% | Reason: Malicious Activity
+180.94.74.222 | Country: AF | Confidence: 100% | Reason: Malicious Activity
+149.54.62.14 | Country: AF | Confidence: 100% | Reason: Malicious Activity
 149.54.81.114 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.33.230 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.15.126 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.23.98 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.51.18 | Country: AF | Confidence: 100% | Reason: Malicious Activity
 149.54.81.170 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.62.202 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.81.106 | Country: AF | Confidence: 100% | Reason: Malicious Activity
-149.54.51.82 | Country: AF | Confidence: 100% | Reason: Malicious Activity
+149.54.81.50 | Country: AF | Confidence: 100% | Reason: Malicious Activity
