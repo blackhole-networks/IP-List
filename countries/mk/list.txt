@@ -1,2 +1,1 @@
 185.193.240.246 | Country: MK | Confidence: 100% | Reason: Malicious Activity
-82.214.112.167 | Country: MK | Confidence: 100% | Reason: Malicious Activity
