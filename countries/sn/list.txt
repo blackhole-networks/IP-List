@@ -1,5 +1,3 @@
-154.125.237.190 | Country: SN | Confidence: 100% | Reason: Malicious Activity
-213.154.77.61 | Country: SN | Confidence: 100% | Reason: Malicious Activity
-41.208.189.78 | Country: SN | Confidence: 100% | Reason: Malicious Activity
-41.219.61.253 | Country: SN | Confidence: 100% | Reason: Malicious Activity
-154.125.246.146 | Country: SN | Confidence: 100% | Reason: Malicious Activity
+154.125.151.151 | Country: SN | Confidence: 100% | Reason: Malicious Activity
+213.154.80.51 | Country: SN | Confidence: 100% | Reason: Malicious Activity
+41.208.147.131 | Country: SN | Confidence: 100% | Reason: Malicious Activity
