@@ -1,2 +1,1 @@
-188.252.198.109 | Country: HR | Confidence: 100% | Reason: Malicious Activity
-89.201.153.220 | Country: HR | Confidence: 100% | Reason: Malicious Activity
+172.216.15.148 | Country: HR | Confidence: 100% | Reason: Malicious Activity
