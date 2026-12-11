@@ -1,3 +1,1 @@
-109.75.50.17 | Country: TJ | Confidence: 100% | Reason: Malicious Activity
-185.177.2.129 | Country: TJ | Confidence: 100% | Reason: Malicious Activity
-94.199.23.52 | Country: TJ | Confidence: 100% | Reason: Malicious Activity
+95.142.84.234 | Country: TJ | Confidence: 100% | Reason: Malicious Activity
