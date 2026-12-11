@@ -1,3 +1,2 @@
 89.16.24.54 | Country: MQ | Confidence: 100% | Reason: Malicious Activity
-188.115.114.15 | Country: MQ | Confidence: 100% | Reason: Malicious Activity
 93.176.0.241 | Country: MQ | Confidence: 100% | Reason: Malicious Activity
