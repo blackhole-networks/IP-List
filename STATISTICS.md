@@ -6,7 +6,7 @@
 - **Countries Represented**: 133
 - **Fallback Lookups Performed**: 0
 - **Unknown Country IPs**: 0
-- **Last Updated**: 2026-12-12T22:14:00.125Z
+- **Last Updated**: 2026-12-12T22:17:18.845Z
 
 ## Top Countries by IP Count
 1. **United States** (US): 2657 IPs
