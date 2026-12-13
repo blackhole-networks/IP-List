@@ -1,4 +1,2 @@
-119.224.20.176 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
-121.73.169.151 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
+219.89.206.236 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
 103.24.137.171 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
-172.204.130.241 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
