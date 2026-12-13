@@ -1,7 +1,7 @@
+195.28.188.134 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+5.77.201.83 | Country: AM | Confidence: 100% | Reason: Malicious Activity
 176.32.193.16 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-109.75.40.243 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-46.36.123.45 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-46.36.123.91 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-46.36.123.139 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-46.36.123.46 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-46.162.203.75 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+217.113.7.101 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+91.103.250.82 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+217.113.5.98 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+46.162.209.20 | Country: AM | Confidence: 100% | Reason: Malicious Activity
