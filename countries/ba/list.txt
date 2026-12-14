@@ -1,2 +1,1 @@
-93.180.96.75 | Country: BA | Confidence: 100% | Reason: Malicious Activity
-5.152.235.42 | Country: BA | Confidence: 100% | Reason: Malicious Activity
+150.40.125.105 | Country: BA | Confidence: 100% | Reason: Malicious Activity
