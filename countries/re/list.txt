@@ -1,2 +1,2 @@
-83.198.81.1 | Country: RE | Confidence: 100% | Reason: Malicious Activity
-41.213.141.162 | Country: RE | Confidence: 100% | Reason: Malicious Activity
+102.213.9.78 | Country: RE | Confidence: 100% | Reason: Malicious Activity
+165.169.99.180 | Country: RE | Confidence: 100% | Reason: Malicious Activity
