@@ -1,5 +1,3 @@
 83.235.16.111 | Country: GR | Confidence: 100% | Reason: Malicious Activity
 94.131.141.75 | Country: GR | Confidence: 100% | Reason: Malicious Activity
-94.67.74.0 | Country: GR | Confidence: 100% | Reason: Malicious Activity
-91.140.17.149 | Country: GR | Confidence: 100% | Reason: Malicious Activity
-169.150.252.179 | Country: GR | Confidence: 100% | Reason: Malicious Activity
+149.210.2.63 | Country: GR | Confidence: 100% | Reason: Malicious Activity
