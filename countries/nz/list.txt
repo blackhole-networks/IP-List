@@ -1,2 +1,6 @@
 125.239.30.108 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
+122.58.50.120 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
+119.224.20.176 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
+202.92.217.97 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
+121.73.169.151 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
 185.99.133.244 | Country: NZ | Confidence: 100% | Reason: Malicious Activity
