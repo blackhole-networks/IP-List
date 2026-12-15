@@ -1,2 +1,4 @@
-190.2.217.134 | Country: CR | Confidence: 100% | Reason: Malicious Activity
-45.65.189.241 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+200.229.144.234 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+201.192.143.139 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+45.65.189.237 | Country: CR | Confidence: 100% | Reason: Malicious Activity
+138.94.58.182 | Country: CR | Confidence: 100% | Reason: Malicious Activity
