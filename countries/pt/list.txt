@@ -1,7 +1,6 @@
-78.130.39.150 | Country: PT | Confidence: 100% | Reason: Malicious Activity
-188.81.218.48 | Country: PT | Confidence: 100% | Reason: Malicious Activity
+89.153.125.230 | Country: PT | Confidence: 100% | Reason: Malicious Activity
 87.103.126.54 | Country: PT | Confidence: 100% | Reason: Malicious Activity
 193.126.226.14 | Country: PT | Confidence: 100% | Reason: Malicious Activity
 81.193.216.17 | Country: PT | Confidence: 100% | Reason: Malicious Activity
-95.94.255.92 | Country: PT | Confidence: 100% | Reason: Malicious Activity
-85.240.193.104 | Country: PT | Confidence: 100% | Reason: Malicious Activity
+95.94.205.12 | Country: PT | Confidence: 100% | Reason: Malicious Activity
+176.78.62.236 | Country: PT | Confidence: 100% | Reason: Malicious Activity
