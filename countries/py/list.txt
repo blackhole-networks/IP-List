@@ -1,2 +1,8 @@
-138.59.225.155 | Country: PY | Confidence: 100% | Reason: Malicious Activity
 190.128.137.226 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+181.127.234.74 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+181.121.138.41 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+181.121.130.56 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+186.17.145.124 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+181.121.142.137 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+181.122.88.181 | Country: PY | Confidence: 100% | Reason: Malicious Activity
+167.250.37.7 | Country: PY | Confidence: 100% | Reason: Malicious Activity
