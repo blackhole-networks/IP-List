@@ -1,2 +1,1 @@
-190.86.199.171 | Country: SV | Confidence: 100% | Reason: Malicious Activity
-138.219.13.21 | Country: SV | Confidence: 100% | Reason: Malicious Activity
+168.227.22.174 | Country: SV | Confidence: 100% | Reason: Malicious Activity
