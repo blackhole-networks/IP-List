@@ -1,2 +1,1 @@
-87.252.97.126 | Country: BH | Confidence: 100% | Reason: Malicious Activity
-89.148.11.203 | Country: BH | Confidence: 100% | Reason: Malicious Activity
+109.161.150.82 | Country: BH | Confidence: 100% | Reason: Malicious Activity
