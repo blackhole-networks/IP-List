@@ -1,2 +1,2 @@
-45.139.252.23 | Country: IS | Confidence: 100% | Reason: Malicious Activity
 185.219.128.228 | Country: IS | Confidence: 100% | Reason: Malicious Activity
+185.25.252.18 | Country: IS | Confidence: 100% | Reason: Malicious Activity
