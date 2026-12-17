@@ -1,8 +1,1 @@
-180.149.125.170 | Country: MN | Confidence: 100% | Reason: Malicious Activity
 43.242.242.190 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.126.15 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.125.167 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.125.169 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.126.5 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.125.215 | Country: MN | Confidence: 100% | Reason: Malicious Activity
-180.149.125.228 | Country: MN | Confidence: 100% | Reason: Malicious Activity
