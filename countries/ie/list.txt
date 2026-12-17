@@ -1,3 +1,4 @@
+34.241.72.117 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+41.180.143.120 | Country: IE | Confidence: 100% | Reason: Malicious Activity
+37.203.49.132 | Country: IE | Confidence: 100% | Reason: Malicious Activity
 4.210.91.174 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-98.71.8.129 | Country: IE | Confidence: 100% | Reason: Malicious Activity
-80.233.12.109 | Country: IE | Confidence: 100% | Reason: Malicious Activity
