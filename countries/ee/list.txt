@@ -1,3 +1,1 @@
-185.155.222.56 | Country: EE | Confidence: 100% | Reason: Malicious Activity
-213.232.112.100 | Country: EE | Confidence: 100% | Reason: Malicious Activity
 83.166.50.15 | Country: EE | Confidence: 100% | Reason: Malicious Activity
