@@ -1,1 +1,2 @@
-41.221.64.223 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
+197.219.228.246 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
+197.235.16.102 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
