@@ -1,1 +1,2 @@
-153.92.156.87 | Country: IS | Confidence: 100% | Reason: Malicious Activity
+45.139.252.115 | Country: IS | Confidence: 100% | Reason: Malicious Activity
+45.139.252.108 | Country: IS | Confidence: 100% | Reason: Malicious Activity
