@@ -1,2 +1,1 @@
-37.26.67.131 | Country: XK | Confidence: 100% | Reason: Malicious Activity
-178.132.223.78 | Country: XK | Confidence: 100% | Reason: Malicious Activity
+185.174.211.47 | Country: XK | Confidence: 100% | Reason: Malicious Activity
