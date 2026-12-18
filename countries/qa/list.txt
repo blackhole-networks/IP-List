@@ -1,2 +1,11 @@
-34.18.25.233 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-37.211.4.240 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.218.192 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.184.232 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+178.153.53.51 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.224.133 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.175.147 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.214.74 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.191.77 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.83.184 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.228.82 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.214.254 | Country: QA | Confidence: 100% | Reason: Malicious Activity
+34.18.197.124 | Country: QA | Confidence: 100% | Reason: Malicious Activity
