@@ -1,1 +1,2 @@
-129.222.109.83 | Country: MG | Confidence: 100% | Reason: Malicious Activity
+41.242.96.2 | Country: MG | Confidence: 100% | Reason: Malicious Activity
+102.16.80.54 | Country: MG | Confidence: 100% | Reason: Malicious Activity
