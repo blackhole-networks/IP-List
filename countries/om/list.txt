@@ -1,3 +1,1 @@
-194.233.111.173 | Country: OM | Confidence: 100% | Reason: Malicious Activity
-37.41.198.162 | Country: OM | Confidence: 100% | Reason: Malicious Activity
-45.13.56.235 | Country: OM | Confidence: 100% | Reason: Malicious Activity
+5.37.128.80 | Country: OM | Confidence: 100% | Reason: Malicious Activity
