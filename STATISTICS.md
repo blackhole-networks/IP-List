@@ -5,4 +5,4 @@
 - **Countries Represented**: 138
 - **Fallback Lookups Performed**: 0
 - **Unknown Country IPs**: 0
-- **Last Updated**: 2026-12-20T01:00:35.129Z
+- **Last Updated**: 2026-12-20T01:03:42.245Z
