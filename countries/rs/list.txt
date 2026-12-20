@@ -1,2 +1,4 @@
-46.240.140.66 | Country: RS | Confidence: 100% | Reason: Malicious Activity
-77.105.18.201 | Country: RS | Confidence: 100% | Reason: Malicious Activity
+109.72.48.228 | Country: RS | Confidence: 100% | Reason: Malicious Activity
+109.245.36.22 | Country: RS | Confidence: 100% | Reason: Malicious Activity
+150.40.126.115 | Country: RS | Confidence: 100% | Reason: Malicious Activity
+109.245.134.18 | Country: RS | Confidence: 100% | Reason: Malicious Activity
