@@ -1,1 +1,1 @@
-186.49.95.113 | Country: UY | Confidence: 100% | Reason: Malicious Activity
+186.52.138.16 | Country: UY | Confidence: 100% | Reason: Malicious Activity
