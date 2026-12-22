@@ -5,40 +5,40 @@ Automated daily sync of up to **10,000 recent malicious IPs** from AbuseIPDB, or
 ## 📊 Current Statistics
 
 - **Total Malicious IPs**: 10,000
-- **Countries Represented**: 122
-- **Last Updated**: 2026-12-21T23:59:16.050Z
+- **Countries Represented**: 129
+- **Last Updated**: 2026-12-22T00:02:41.676Z
 - **Next Update**: Automatically runs daily at midnight UTC
 
 ## 🌍 Top Countries by IP Count
 
 | Rank | Country | Code | IP Count | List |
 |------|---------|------|----------|------|
-| 1 | United States | US | 3,116 | [View](./countries/us/list.txt) |
-| 2 | Netherlands | NL | 1,008 | [View](./countries/nl/list.txt) |
-| 3 | China | CN | 595 | [View](./countries/cn/list.txt) |
-| 4 | Germany | DE | 458 | [View](./countries/de/list.txt) |
-| 5 | SG | SG | 389 | [View](./countries/sg/list.txt) |
-| 6 | Japan | JP | 326 | [View](./countries/jp/list.txt) |
-| 7 | India | IN | 315 | [View](./countries/in/list.txt) |
-| 8 | United Kingdom | GB | 303 | [View](./countries/gb/list.txt) |
-| 9 | South Korea | KR | 299 | [View](./countries/kr/list.txt) |
-| 10 | HK | HK | 281 | [View](./countries/hk/list.txt) |
-| 11 | Brazil | BR | 257 | [View](./countries/br/list.txt) |
-| 12 | Canada | CA | 234 | [View](./countries/ca/list.txt) |
-| 13 | Indonesia | ID | 206 | [View](./countries/id/list.txt) |
-| 14 | France | FR | 191 | [View](./countries/fr/list.txt) |
-| 15 | Vietnam | VN | 165 | [View](./countries/vn/list.txt) |
-| 16 | TW | TW | 143 | [View](./countries/tw/list.txt) |
-| 17 | Russia | RU | 120 | [View](./countries/ru/list.txt) |
-| 18 | BE | BE | 119 | [View](./countries/be/list.txt) |
-| 19 | CH | CH | 104 | [View](./countries/ch/list.txt) |
-| 20 | MY | MY | 98 | [View](./countries/my/list.txt) |
+| 1 | United States | US | 3,051 | [View](./countries/us/list.txt) |
+| 2 | Netherlands | NL | 882 | [View](./countries/nl/list.txt) |
+| 3 | China | CN | 622 | [View](./countries/cn/list.txt) |
+| 4 | Germany | DE | 495 | [View](./countries/de/list.txt) |
+| 5 | SG | SG | 362 | [View](./countries/sg/list.txt) |
+| 6 | India | IN | 357 | [View](./countries/in/list.txt) |
+| 7 | United Kingdom | GB | 331 | [View](./countries/gb/list.txt) |
+| 8 | Japan | JP | 316 | [View](./countries/jp/list.txt) |
+| 9 | South Korea | KR | 311 | [View](./countries/kr/list.txt) |
+| 10 | Canada | CA | 261 | [View](./countries/ca/list.txt) |
+| 11 | HK | HK | 257 | [View](./countries/hk/list.txt) |
+| 12 | Brazil | BR | 193 | [View](./countries/br/list.txt) |
+| 13 | Indonesia | ID | 189 | [View](./countries/id/list.txt) |
+| 14 | TW | TW | 169 | [View](./countries/tw/list.txt) |
+| 15 | France | FR | 164 | [View](./countries/fr/list.txt) |
+| 16 | BE | BE | 162 | [View](./countries/be/list.txt) |
+| 17 | Vietnam | VN | 153 | [View](./countries/vn/list.txt) |
+| 18 | Russia | RU | 135 | [View](./countries/ru/list.txt) |
+| 19 | MY | MY | 119 | [View](./countries/my/list.txt) |
+| 20 | FI | FI | 115 | [View](./countries/fi/list.txt) |
 
 
-*...and 102 more countries*
+*...and 109 more countries*
 
 
 ---
-*Last Updated: 2026-12-21T23:59:16.050Z*  
+*Last Updated: 2026-12-22T00:02:41.676Z*  
 *Next Update: Daily at 00:00 UTC*  
 *Data Source: AbuseIPDB (Confidence 75%+)*
