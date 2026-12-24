@@ -1,2 +1,1 @@
-197.158.16.122 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
-197.158.45.228 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
+197.235.16.100 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
