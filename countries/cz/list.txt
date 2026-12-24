@@ -1,8 +1,2 @@
 194.228.130.179 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-46.135.107.228 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-185.242.6.54 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-185.242.6.118 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-185.242.6.70 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-185.242.6.124 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-185.242.6.94 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
-95.129.101.177 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
+178.249.209.171 | Country: CZ | Confidence: 100% | Reason: Malicious Activity
