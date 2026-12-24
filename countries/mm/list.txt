@@ -1,5 +1,2 @@
-136.228.161.66 | Country: MM | Confidence: 100% | Reason: Malicious Activity
-116.206.193.83 | Country: MM | Confidence: 100% | Reason: Malicious Activity
-116.206.193.18 | Country: MM | Confidence: 100% | Reason: Malicious Activity
+121.54.165.62 | Country: MM | Confidence: 100% | Reason: Malicious Activity
 103.154.241.42 | Country: MM | Confidence: 100% | Reason: Malicious Activity
-116.206.193.93 | Country: MM | Confidence: 100% | Reason: Malicious Activity
