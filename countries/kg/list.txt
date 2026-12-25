@@ -1,3 +1,1 @@
 178.217.172.75 | Country: KG | Confidence: 100% | Reason: Malicious Activity
-217.29.30.135 | Country: KG | Confidence: 100% | Reason: Malicious Activity
-31.192.250.112 | Country: KG | Confidence: 100% | Reason: Malicious Activity
