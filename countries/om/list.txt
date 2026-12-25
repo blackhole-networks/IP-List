@@ -1,1 +1,2 @@
-161.8.84.153 | Country: OM | Confidence: 100% | Reason: Malicious Activity
+89.147.149.87 | Country: OM | Confidence: 100% | Reason: Malicious Activity
+37.41.198.162 | Country: OM | Confidence: 100% | Reason: Malicious Activity
