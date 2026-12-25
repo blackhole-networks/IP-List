@@ -6,7 +6,7 @@ Automated daily sync of up to **10,000 recent malicious IPs** from AbuseIPDB, or
 
 - **Total Malicious IPs**: 10,000
 - **Countries Represented**: 132
-- **Last Updated**: 2026-12-25T00:19:00.237Z
+- **Last Updated**: 2026-12-25T00:21:59.262Z
 - **Next Update**: Automatically runs daily at midnight UTC
 
 ## 🌍 Top Countries by IP Count
@@ -39,6 +39,6 @@ Automated daily sync of up to **10,000 recent malicious IPs** from AbuseIPDB, or
 
 
 ---
-*Last Updated: 2026-12-25T00:19:00.237Z*  
+*Last Updated: 2026-12-25T00:21:59.262Z*  
 *Next Update: Daily at 00:00 UTC*  
 *Data Source: AbuseIPDB (Confidence 75%+)*
