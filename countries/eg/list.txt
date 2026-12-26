@@ -1,6 +1,8 @@
-196.204.23.10 | Country: EG | Confidence: 100% | Reason: Malicious Activity
-41.65.68.75 | Country: EG | Confidence: 100% | Reason: Malicious Activity
 197.199.224.52 | Country: EG | Confidence: 100% | Reason: Malicious Activity
-62.117.34.147 | Country: EG | Confidence: 100% | Reason: Malicious Activity
-81.10.57.8 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+41.64.172.51 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+156.203.43.124 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+82.129.237.3 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+41.128.181.199 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+197.167.196.178 | Country: EG | Confidence: 100% | Reason: Malicious Activity
+197.163.28.117 | Country: EG | Confidence: 100% | Reason: Malicious Activity
 196.219.224.230 | Country: EG | Confidence: 100% | Reason: Malicious Activity
