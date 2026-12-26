@@ -1,1 +1,2 @@
-212.108.143.186 | Country: CY | Confidence: 100% | Reason: Malicious Activity
+94.78.89.46 | Country: CY | Confidence: 100% | Reason: Malicious Activity
+93.182.76.176 | Country: CY | Confidence: 100% | Reason: Malicious Activity
