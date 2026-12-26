@@ -1,2 +1,2 @@
-186.52.183.91 | Country: UY | Confidence: 100% | Reason: Malicious Activity
-190.64.90.158 | Country: UY | Confidence: 100% | Reason: Malicious Activity
+186.52.133.140 | Country: UY | Confidence: 100% | Reason: Malicious Activity
+200.40.49.206 | Country: UY | Confidence: 100% | Reason: Malicious Activity
