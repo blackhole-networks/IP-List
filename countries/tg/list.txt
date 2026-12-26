@@ -1,3 +1,1 @@
-196.170.21.161 | Country: TG | Confidence: 100% | Reason: Malicious Activity
-102.64.163.219 | Country: TG | Confidence: 100% | Reason: Malicious Activity
-102.64.219.98 | Country: TG | Confidence: 100% | Reason: Malicious Activity
+196.171.101.197 | Country: TG | Confidence: 100% | Reason: Malicious Activity
