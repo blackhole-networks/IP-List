@@ -1,2 +1,1 @@
-190.58.179.203 | Country: TT | Confidence: 100% | Reason: Malicious Activity
-190.58.179.219 | Country: TT | Confidence: 100% | Reason: Malicious Activity
+186.45.130.25 | Country: TT | Confidence: 100% | Reason: Malicious Activity
