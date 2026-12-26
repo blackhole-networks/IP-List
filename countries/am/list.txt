@@ -1,4 +1,2 @@
-217.113.5.98 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-176.32.193.16 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-212.34.243.175 | Country: AM | Confidence: 100% | Reason: Malicious Activity
-217.113.7.117 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+195.28.188.190 | Country: AM | Confidence: 100% | Reason: Malicious Activity
+212.34.246.2 | Country: AM | Confidence: 100% | Reason: Malicious Activity
