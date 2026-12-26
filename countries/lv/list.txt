@@ -1,6 +1,5 @@
-84.15.219.141 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-213.101.129.16 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-194.165.16.21 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-194.165.16.123 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-109.73.102.68 | Country: LV | Confidence: 100% | Reason: Malicious Activity
-31.56.206.38 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+195.123.211.81 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+185.82.127.22 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+194.165.16.163 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+194.165.16.162 | Country: LV | Confidence: 100% | Reason: Malicious Activity
+194.165.16.122 | Country: LV | Confidence: 100% | Reason: Malicious Activity
