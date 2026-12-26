@@ -1,5 +1,8 @@
 190.202.89.69 | Country: VE | Confidence: 100% | Reason: Malicious Activity
 201.249.192.30 | Country: VE | Confidence: 100% | Reason: Malicious Activity
-74.123.48.26 | Country: VE | Confidence: 100% | Reason: Malicious Activity
-38.159.57.82 | Country: VE | Confidence: 100% | Reason: Malicious Activity
-190.205.124.42 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+200.8.77.37 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+143.255.85.99 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+38.137.234.206 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+201.249.89.102 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+190.153.18.11 | Country: VE | Confidence: 100% | Reason: Malicious Activity
+38.58.191.100 | Country: VE | Confidence: 100% | Reason: Malicious Activity
