@@ -1,1 +1,2 @@
-67.230.42.157 | Country: JM | Confidence: 100% | Reason: Malicious Activity
+69.160.104.166 | Country: JM | Confidence: 100% | Reason: Malicious Activity
+208.138.38.154 | Country: JM | Confidence: 100% | Reason: Malicious Activity
