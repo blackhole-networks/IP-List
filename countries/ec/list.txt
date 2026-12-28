@@ -1,7 +1,4 @@
-190.96.103.214 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-200.24.131.229 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-186.68.83.195 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-186.68.83.196 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-186.69.114.127 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-186.5.7.67 | Country: EC | Confidence: 100% | Reason: Malicious Activity
-38.224.81.123 | Country: EC | Confidence: 100% | Reason: Malicious Activity
+181.188.237.215 | Country: EC | Confidence: 100% | Reason: Malicious Activity
+181.188.237.214 | Country: EC | Confidence: 100% | Reason: Malicious Activity
+181.188.237.223 | Country: EC | Confidence: 100% | Reason: Malicious Activity
+8.243.194.106 | Country: EC | Confidence: 100% | Reason: Malicious Activity
