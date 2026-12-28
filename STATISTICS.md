@@ -2,7 +2,7 @@
 
 - **Total Malicious IPs**: 10000
 - **Invalid IPs Filtered**: 0
-- **Countries Represented**: 129
+- **Countries Represented**: 128
 - **Fallback Lookups Performed**: 0
 - **Unknown Country IPs**: 0
-- **Last Updated**: 2026-12-27T23:59:53.176Z
+- **Last Updated**: 2026-12-28T00:02:59.685Z
