@@ -1,3 +1,8 @@
-146.70.92.46 | Country: DK | Confidence: 100% | Reason: Malicious Activity
-130.226.254.28 | Country: DK | Confidence: 100% | Reason: Malicious Activity
-146.70.42.150 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+146.70.92.14 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+92.62.123.84 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+217.71.4.66 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+37.128.144.106 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+90.184.10.74 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+158.173.74.33 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+185.129.62.62 | Country: DK | Confidence: 100% | Reason: Malicious Activity
+185.129.61.5 | Country: DK | Confidence: 100% | Reason: Malicious Activity
