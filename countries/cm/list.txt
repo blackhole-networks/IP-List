@@ -1,5 +1,2 @@
-41.205.88.70 | Country: CM | Confidence: 100% | Reason: Malicious Activity
-165.210.33.44 | Country: CM | Confidence: 100% | Reason: Malicious Activity
+143.105.152.252 | Country: CM | Confidence: 100% | Reason: Malicious Activity
 143.105.152.31 | Country: CM | Confidence: 100% | Reason: Malicious Activity
-143.105.152.171 | Country: CM | Confidence: 100% | Reason: Malicious Activity
-102.244.78.57 | Country: CM | Confidence: 100% | Reason: Malicious Activity
