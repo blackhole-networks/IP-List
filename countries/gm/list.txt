@@ -1,1 +1,1 @@
-197.148.75.207 | Country: GM | Confidence: 100% | Reason: Malicious Activity
+102.69.160.14 | Country: GM | Confidence: 100% | Reason: Malicious Activity
