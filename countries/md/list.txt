@@ -1,5 +1,3 @@
 143.246.221.193 | Country: MD | Confidence: 100% | Reason: Malicious Activity
 2001:678:6d4:8300::3ead:101 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-95.153.111.219 | Country: MD | Confidence: 100% | Reason: Malicious Activity
-85.122.129.104 | Country: MD | Confidence: 100% | Reason: Malicious Activity
 83.218.211.42 | Country: MD | Confidence: 100% | Reason: Malicious Activity
