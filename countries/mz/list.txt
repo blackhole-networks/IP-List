@@ -1,2 +1,1 @@
-197.219.210.98 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
 197.235.18.190 | Country: MZ | Confidence: 100% | Reason: Malicious Activity
