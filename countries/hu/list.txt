@@ -1,5 +1,9 @@
+178.48.181.3 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+91.219.236.101 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+91.219.236.113 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+79.127.182.3 | Country: HU | Confidence: 100% | Reason: Malicious Activity
 94.21.177.203 | Country: HU | Confidence: 100% | Reason: Malicious Activity
-84.224.190.127 | Country: HU | Confidence: 100% | Reason: Malicious Activity
-178.238.212.137 | Country: HU | Confidence: 100% | Reason: Malicious Activity
-217.144.53.132 | Country: HU | Confidence: 100% | Reason: Malicious Activity
 195.228.174.61 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+217.144.53.132 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+178.48.46.13 | Country: HU | Confidence: 100% | Reason: Malicious Activity
+62.112.194.211 | Country: HU | Confidence: 100% | Reason: Malicious Activity
