@@ -1,2 +1,1 @@
-154.127.36.9 | Country: BJ | Confidence: 100% | Reason: Malicious Activity
-154.127.44.72 | Country: BJ | Confidence: 100% | Reason: Malicious Activity
+154.127.34.194 | Country: BJ | Confidence: 100% | Reason: Malicious Activity
