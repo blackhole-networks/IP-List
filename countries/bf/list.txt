@@ -1,2 +1,1 @@
-102.179.135.86 | Country: BF | Confidence: 100% | Reason: Malicious Activity
-102.180.27.10 | Country: BF | Confidence: 100% | Reason: Malicious Activity
+102.180.133.24 | Country: BF | Confidence: 100% | Reason: Malicious Activity
