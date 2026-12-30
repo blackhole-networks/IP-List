@@ -1,15 +1,4 @@
-84.13.140.62 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-156.244.10.233 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.152.59 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.6.93 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.224.92 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-8.228.199.27 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.237.247 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.35.171 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.26.65 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.204.27 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-34.166.249.33 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-84.13.159.148 | Country: SA | Confidence: 100% | Reason: Malicious Activity
+34.166.14.230 | Country: SA | Confidence: 100% | Reason: Malicious Activity
 79.170.53.30 | Country: SA | Confidence: 100% | Reason: Malicious Activity
+2.88.129.171 | Country: SA | Confidence: 100% | Reason: Malicious Activity
 139.64.5.105 | Country: SA | Confidence: 100% | Reason: Malicious Activity
-84.13.132.4 | Country: SA | Confidence: 100% | Reason: Malicious Activity
