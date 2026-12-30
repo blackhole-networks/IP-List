@@ -1,3 +1,3 @@
+195.29.138.14 | Country: HR | Confidence: 100% | Reason: Malicious Activity
 194.56.75.12 | Country: HR | Confidence: 100% | Reason: Malicious Activity
-195.29.83.164 | Country: HR | Confidence: 100% | Reason: Malicious Activity
-207.211.210.83 | Country: HR | Confidence: 100% | Reason: Malicious Activity
+149.102.247.132 | Country: HR | Confidence: 100% | Reason: Malicious Activity
