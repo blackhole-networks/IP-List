@@ -1,2 +1,10 @@
+45.153.26.252 | Country: GE | Confidence: 100% | Reason: Malicious Activity
 45.136.55.7 | Country: GE | Confidence: 100% | Reason: Malicious Activity
-176.74.65.26 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+72.56.254.14 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+185.228.133.66 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+93.177.157.179 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+85.117.60.141 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+45.154.89.168 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+178.134.41.224 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+85.117.56.104 | Country: GE | Confidence: 100% | Reason: Malicious Activity
+37.110.169.59 | Country: GE | Confidence: 100% | Reason: Malicious Activity
