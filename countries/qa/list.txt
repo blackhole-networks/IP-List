@@ -1,5 +1,2 @@
-89.211.235.107 | Country: QA | Confidence: 100% | Reason: Malicious Activity
 34.18.215.43 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-34.18.8.155 | Country: QA | Confidence: 100% | Reason: Malicious Activity
 34.18.160.204 | Country: QA | Confidence: 100% | Reason: Malicious Activity
-82.148.115.75 | Country: QA | Confidence: 100% | Reason: Malicious Activity
