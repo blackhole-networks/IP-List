@@ -1,2 +1,1 @@
-65.48.252.87 | Country: BB | Confidence: 100% | Reason: Malicious Activity
-200.50.67.106 | Country: BB | Confidence: 100% | Reason: Malicious Activity
+69.73.224.136 | Country: BB | Confidence: 100% | Reason: Malicious Activity
