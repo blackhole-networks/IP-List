@@ -1,4 +1,3 @@
-156.38.30.38 | Country: BW | Confidence: 100% | Reason: Malicious Activity
-168.167.228.123 | Country: BW | Confidence: 100% | Reason: Malicious Activity
-168.167.228.198 | Country: BW | Confidence: 100% | Reason: Malicious Activity
-168.167.228.85 | Country: BW | Confidence: 100% | Reason: Malicious Activity
+41.216.211.194 | Country: BW | Confidence: 100% | Reason: Malicious Activity
+168.167.228.109 | Country: BW | Confidence: 100% | Reason: Malicious Activity
+168.167.228.120 | Country: BW | Confidence: 100% | Reason: Malicious Activity
