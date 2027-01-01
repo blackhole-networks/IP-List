@@ -1,1 +1,1 @@
-212.112.115.211 | Country: KG | Confidence: 100% | Reason: Malicious Activity
+77.235.19.235 | Country: KG | Confidence: 100% | Reason: Malicious Activity
