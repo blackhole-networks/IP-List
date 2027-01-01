@@ -1,4 +1,1 @@
 213.6.16.41 | Country: PS | Confidence: 100% | Reason: Malicious Activity
-77.91.130.188 | Country: PS | Confidence: 100% | Reason: Malicious Activity
-185.21.120.72 | Country: PS | Confidence: 100% | Reason: Malicious Activity
-82.102.207.227 | Country: PS | Confidence: 100% | Reason: Malicious Activity
