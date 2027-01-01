@@ -1,4 +1,1 @@
-41.139.19.159 | Country: GH | Confidence: 100% | Reason: Malicious Activity
-197.251.249.110 | Country: GH | Confidence: 100% | Reason: Malicious Activity
-41.139.44.193 | Country: GH | Confidence: 100% | Reason: Malicious Activity
-41.139.47.230 | Country: GH | Confidence: 100% | Reason: Malicious Activity
+41.139.28.178 | Country: GH | Confidence: 100% | Reason: Malicious Activity
