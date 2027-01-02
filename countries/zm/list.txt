@@ -1,2 +1,6 @@
 165.56.70.106 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
-41.63.0.88 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
+41.72.125.46 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
+102.23.122.235 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
+41.72.124.214 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
+213.193.37.52 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
+41.173.43.34 | Country: ZM | Confidence: 100% | Reason: Malicious Activity
