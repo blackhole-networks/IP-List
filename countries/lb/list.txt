@@ -1,2 +1,1 @@
 185.252.101.78 | Country: LB | Confidence: 100% | Reason: Malicious Activity
-178.135.122.97 | Country: LB | Confidence: 100% | Reason: Malicious Activity
