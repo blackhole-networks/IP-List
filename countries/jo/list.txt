@@ -1,4 +1,1 @@
-46.185.131.10 | Country: JO | Confidence: 100% | Reason: Malicious Activity
-94.249.59.94 | Country: JO | Confidence: 100% | Reason: Malicious Activity
-194.165.132.114 | Country: JO | Confidence: 100% | Reason: Malicious Activity
-92.253.102.43 | Country: JO | Confidence: 100% | Reason: Malicious Activity
+188.247.83.225 | Country: JO | Confidence: 100% | Reason: Malicious Activity
