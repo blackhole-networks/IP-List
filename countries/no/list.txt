@@ -1,8 +1,7 @@
-85.164.107.25 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-193.90.12.122 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-109.247.190.45 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+88.91.207.102 | Country: NO | Confidence: 100% | Reason: Malicious Activity
 84.209.92.99 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-185.12.59.118 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-195.159.64.135 | Country: NO | Confidence: 100% | Reason: Malicious Activity
 84.209.180.62 | Country: NO | Confidence: 100% | Reason: Malicious Activity
-83.108.65.29 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+79.161.110.92 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+185.243.218.232 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+81.167.26.57 | Country: NO | Confidence: 100% | Reason: Malicious Activity
+193.90.12.122 | Country: NO | Confidence: 100% | Reason: Malicious Activity
