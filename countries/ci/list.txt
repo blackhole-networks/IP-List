@@ -1,4 +1,7 @@
-2c0f:ecf0:83a:ed00:c43b:52d6:44ed:87ce | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.154.84.192 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+102.142.253.210 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+2c0f:ecf0:83a:ed00:f828:dda6:d1e5:bef | Country: CI | Confidence: 100% | Reason: Malicious Activity
+160.155.203.101 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+196.47.175.50 | Country: CI | Confidence: 100% | Reason: Malicious Activity
+154.68.51.231 | Country: CI | Confidence: 100% | Reason: Malicious Activity
 102.67.221.47 | Country: CI | Confidence: 100% | Reason: Malicious Activity
-160.155.70.10 | Country: CI | Confidence: 100% | Reason: Malicious Activity
-41.191.71.154 | Country: CI | Confidence: 100% | Reason: Malicious Activity
