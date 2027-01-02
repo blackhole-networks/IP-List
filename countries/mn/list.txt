@@ -1,1 +1,2 @@
-45.117.32.230 | Country: MN | Confidence: 100% | Reason: Malicious Activity
+180.149.126.4 | Country: MN | Confidence: 100% | Reason: Malicious Activity
+180.149.126.7 | Country: MN | Confidence: 100% | Reason: Malicious Activity
