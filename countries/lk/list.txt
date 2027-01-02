@@ -1,3 +1,2 @@
-112.134.214.19 | Country: LK | Confidence: 100% | Reason: Malicious Activity
 220.247.224.226 | Country: LK | Confidence: 100% | Reason: Malicious Activity
-222.165.187.3 | Country: LK | Confidence: 100% | Reason: Malicious Activity
+124.43.21.94 | Country: LK | Confidence: 100% | Reason: Malicious Activity
