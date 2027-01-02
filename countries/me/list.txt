@@ -1,2 +1,1 @@
-109.72.100.180 | Country: ME | Confidence: 100% | Reason: Malicious Activity
 195.66.185.59 | Country: ME | Confidence: 100% | Reason: Malicious Activity
